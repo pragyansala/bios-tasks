@@ -1,11 +1,30 @@
+# Bandit Level 0 → Level 1
 
-Password for level 1 : 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
-password for level 2 : PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
-password for level 3 : 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
-password for level 4 : xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
-password for level 5 : 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
-password for level 6 : pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
-password for level 7 : Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
-password for level 8 : VR1ljMayciFxbnUokuQmJFw6QC9VKtub
-password for level 9 : EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
-password for level 10: B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+## Challenge
+
+The password for the next level is stored in a file named `readme`.
+
+## Commands Used
+
+```bash
+ls
+cat readme
+```
+
+## Explanation
+
+- `ls`: Lists the files and directories in the current directory.
+- `cat readme`: Displays the contents of the readme file.
+
+## Solution
+
+1. First, I used `ls` to identify the available files.
+2. Then, I used `cat readme` to read the contents of the file.
+3. The output contained the password required to access the next level.
+
+## What I Learned
+
+- How to list files using `ls`.
+- How to read files using `cat`.
+- How to navigate the Bandit challenge environment.
+
