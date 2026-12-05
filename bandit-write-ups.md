@@ -52,3 +52,41 @@ bandit0
 ## Reference
 
 [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
+
+# Bandit Level 9 → Level 10
+
+## Challenge Description
+
+The password for the next level is stored in the file `data.txt`, inside one of the few human-readable strings, preceded by several `=` characters.
+
+**Website:** [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
+
+## Commands Used
+
+- `strings` – Extracts human-readable strings from a file.
+- `grep` – Searches for lines matching a particular pattern.
+
+## Solution
+
+1. First, I used the `strings` command to extract readable text from `data.txt`.
+2. Then, I used `grep` to filter the output and find lines containing multiple `=` characters.
+3. The matching line contains the password for the next level.
+
+## Command
+
+```bash
+strings data.txt | grep "==="
+```
+
+## What I Learned
+
+- How to extract readable strings from binary or non-text files.
+- How to search for specific patterns using `grep`.
+- How to combine commands using a pipe (`|`).
+
+> **Key Concept:** The pipe operator sends the output of one command as the input of another command.
+
+## Reference
+
+[OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
+
