@@ -20,6 +20,10 @@
 4. now we can logged into the Bandit server.
 
 
+
+
+
+
 ### Bandit Level 0 → Level 1 – Writeup
 
 **challange:** Find the password for Level 1.
