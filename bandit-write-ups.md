@@ -1,4 +1,4 @@
-### Bandit Level 0 – Writeup
+###1)Bandit Level 0 – Writeup
 
 **challange:** Log in to the Bandit game server using SSH.
 
@@ -18,13 +18,12 @@
    ```
 
 4. now we can logged into the Bandit server.
+   '''
 
 
 
 
-
-
-### Bandit Level 0 → Level 1 – Writeup
+###2)Bandit Level 0 → Level 1 – Writeup
 
 **challange:** Find the password for Level 1.
 
