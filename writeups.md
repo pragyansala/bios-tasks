@@ -40,6 +40,28 @@
 7. In this file the password is present so we executing the command cat `"./...Hiding-From-you"`.
 8. I found the password `xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq`.
 9. used this password to log into `bandit4` using SSH.
-  
-    
+
+# Bandit Level 4 to Level 5
+
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit4` using the password obtained from level 3
+3. Entered the `inhere` directory using `cd inhere`.
+4. Used the `ls` command to list the files.
+5. Used the `file ./*` command to identify the human-readable file.
+6. Found the file containing ASCII text.
+7. Used the `cat ./file07` command to read the file and find the password.
+8. Used this password `6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG` to log bandit `bandit5` using SSH.
+
+# Bandit Level 5 to Level 6
+
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit5` and the password obtained from Level 4.
+3. Entered the `inhere` directory using the command `cd inhere`.
+4. Used the `ls -l` command to explore the directory.
+5. Used the `find . -type f -size 1033c ! -executable` command to search for the file matching the given conditions.
+6. Found the file that was human-readable, exactly 1033 bytes in size, and not executable.
+7. Used the `cat maybehere07/.file02` command to read the file and obtain the password.
+8. Used this password to log into `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW` as bandit6 using SSH.
+
+
 
