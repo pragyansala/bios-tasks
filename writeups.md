@@ -10,12 +10,11 @@
 7. Used `cat readme` to read the next level's password.
 8. Used the password to log in as `bandit1`.
 
+# Bandit Level 1 to Level 2
 
-## Bandit Level 1 to Level 2
-1.connected to the bandit server using SSH.
-2.Logged in with username 'bandit1'and password '6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR'.
-3.After logged the password is stored in a file '-'.
-4.check the password using cat command 'cat ./-'.
-5.And i found the password 'PK8fYLZg2hnHSz83plBL1iEPKdD3QToB'
-6.I use this password to log into the username 'bandit2.
-
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit1` and password `6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR`.
+3. Found a file named `-` in the home directory.
+4. Used the command `cat ./-` to read the file.
+5. Found the next level's password: `PK8fYLZg2hnHSz83plBL1iEPKdD3QToB`.
+6. Used this password to log in as `bandit2` using SSH.
