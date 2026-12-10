@@ -21,12 +21,25 @@
 
 # Bandit Level 2 to Level 3
 
-1.connected to the bandit server using SSH.
-2.Logged in with username `bandit2` and password  `PK8fYLZg2hnHSz83plBL1iEPKdD3QToB`.
-3.check the file using `ls -l` command.
-4.The password is in the file `--spaces in this filename`.
-5.used the cat command `cat --"spaces in this filename`.
-6.I found the password `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
-7.used this password to log into `bandit3` using SSH.
+1. connected to the bandit server using SSH.
+2. Logged in with username `bandit2` and password  `PK8fYLZg2hnHSz83plBL1iEPKdD3QToB`.
+3. check the file using `ls -l` command.
+4. The password is in the file `--spaces in this filename`.
+5. used the cat command `cat --"spaces in this filename`.
+6. I found the password `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
+7. used this password to log into `bandit3` using SSH.
 
+# Bandit Level 3 to Level 4
+
+1. connected to the bandit server using SSH.
+2. Logged in with username `bandit3` and password `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`.
+3. check the directory `inhere`  using  the command `ls -l`.
+4. Enter into the directory using `cd inhere`.
+5. Now from the question the file is present in the hidden files, so to find the hidden files we use the command `ls -la`.
+6. After executing the command we can found a file named `...Hiding-From-You`.
+7. In this file the password is present so we executing the command cat `"./...Hiding-From-you"`.
+8. I found the password `xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq`.
+9. used this password to log into `bandit4` using SSH.
+  
+    
 
