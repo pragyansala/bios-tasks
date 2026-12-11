@@ -4,11 +4,14 @@
 1. Connected to the Bandit server using SSH(secure shell).
 2. Used hostname: `bandit.labs.overthewire.org`.
 3. Used port: `2220`.
-4. Logged in with username `bandit0` and password `bandit0`.
-5. After login, moved to Level 1.
-6. Used `ls` to find the `readme` file.
-7. Used `cat readme` to read the next level's password.
-8. Used the password to log in as `bandit1`.
+4. Logged in with username `bandit0` and password `bandit0` using the below command.
+   ```bash
+    ssh -p 2220 bandit0@bandit.labs.overthewire
+   ```
+6. After login, moved to Level 1.
+7. Used `ls` to find the `readme` file.
+8. Used `cat readme` to read the next level's password.
+9. Used the password to log in as `bandit1`.
 
 # Bandit Level 1 to Level 2
 
@@ -62,6 +65,73 @@
 6. Found the file that was human-readable, exactly 1033 bytes in size, and not executable.
 7. Used the `cat maybehere07/.file02` command to read the file and obtain the password.
 8. Used this password to log into `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW` as bandit6 using SSH.
+
+ # Bandit Level 6 to Level 7
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit6` and the password obtained from
+   Level 5.
+3. Used the find command to search the server for a file owned by
+   user bandit7, owned by group bandit6, and exactly 33 bytes in
+   size.
+   ```bash
+   find / -user bandit7 -group bandit6 -size 33c 2>/dev/null
+   ```
+5. Found the file matching all the given conditions.
+6. Used the cat command with the file's path to read its contents and
+   obtain the password `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3` for the next level.
+7. Used this password to log in as `bandit7` through SSH.
+
+# Bandit Level 7 to Level 8
+1. connected to the bandit server using SSH.
+2. Logged in with username `Bandit7` and the password obtained from level 6.
+3. I used `ls -l` to check the file.
+4. Used the below command to find the password which is present next to `millionth`.
+   ```bash
+    cat data.txt|grep millionth*
+   ```
+5.The `cat data.txt` gives it output as input to `grep millionth*` so it founds the password next to millionth.
+6. used this password `VR1ljMayciFxbnUokuQmJFw6QC9VKtub` to log in as `bandit8` through SSH.
+
+# Bandit Level 8 to Level 9
+
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit8` and the password obtained from Level 7.
+3. Used the `ls` command to locate the `data.txt` file.
+4. Used the below command to find the line that occurs only once.
+ ```bash
+   sort data.txt | uniq -u
+   ```
+6. Found the unique line, which contained the password for the next level.
+7. Used this password `EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl` to log in as `bandit9` through SSH.
+
+# Bandit Level 9 to Level 10
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit9` and the password obtained from
+   Level 8.
+3. Used the `ls` command to locate the `data.txt` file.
+4. Used the strings data.txt command to display the human-readable
+   text inside the file.
+5. Used the grep command to find the line containing several =
+   characters
+   ```bash
+   strings data.txt | grep "==="
+   ```
+6. Found the line containing the password `B0s2khmbT9u0geKuOoVGW3JZKhndE3BG` for the next level.
+7. Used this password to log in as `bandit10` through SSH.
+
+# Bandit Level 10 to Level 11
+
+1. connected to the Bandit server using SSH.
+2. Logged in with username `bandit10` and the password obtained from
+   Level 9.
+3. Used the `ls-l` to check the file `data.txt`.
+4. To decode the base64 encoded data present file we have to use base64 command.
+   ```bash
+    base64 data.txt
+   ```
+5. I found the password `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro` for the next level.
+6. Used this password to log in as `bandit11` through SSH.
+   
 
 
 
