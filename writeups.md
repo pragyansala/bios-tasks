@@ -88,7 +88,6 @@
 4. Used the below command to find the password which is present next to `millionth`.
    ```bash
     cat data.txt|grep millionth*
-   ```
 5.The `cat data.txt` gives it output as input to `grep millionth*` so it founds the password next to millionth.
 6. used this password `VR1ljMayciFxbnUokuQmJFw6QC9VKtub` to log in as `bandit8` through SSH.
 
@@ -214,7 +213,6 @@ file *
 3. Used the nc command to connect to port 30000 on localhost.
 4. Submitted the current level password to the server.
 5. Received the password for Level 15.
-Command used:
 ```bash
 nc localhost 30000
 
