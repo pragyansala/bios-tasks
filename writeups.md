@@ -88,7 +88,7 @@
 4. Used the below command to find the password which is present next to `millionth`.
    ```bash
     cat data.txt|grep millionth*
-5.The `cat data.txt` gives it output as input to `grep millionth*` so it founds the password next to millionth.
+5. The `cat data.txt` gives it output as input to `grep millionth*` so it founds the password next to millionth.
 6. used this password `VR1ljMayciFxbnUokuQmJFw6QC9VKtub` to log in as `bandit8` through SSH.
 
 # Bandit Level 8 to Level 9
