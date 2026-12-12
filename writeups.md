@@ -153,6 +153,34 @@
 - `A-Za-z` – Selects all uppercase and lowercase letters.
 - `N-ZA-Mn-za-m` – Rotates the letters by 13 positions.
    
+# Bandit Level 12 → Level 13
 
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit12` and the password obtained from Level 11.
+3. Created a temporary directory using `mktemp -d`.
+4. Copied `data.txt` into the temporary directory using `cp`.
+5. Used `xxd -r data.txt > data` to convert the hexdump into its original binary format.
+6. Used `file data` to identify the file format.
+7. Found that the file was GZIP compressed and decompressed it using `gzip -d`.
+8. Used the `file` command again and identified the next file as a TAR archive.
+9. Extracted the TAR archive using `tar -xf`.
+10. Repeated the process of identifying and extracting the compressed files until reaching a readable text file.
+11. Used the `cat` command to display the password for Level 13.
+
+### Commands Used
+
+```bash
+mktemp -d
+cd /tmp/<temporary-directory>
+cp ~/data.txt .
+xxd -r data.txt > data
+file data
+mv data data.gz
+gzip -d data.gz
+file data
+tar -xf data
+ls -l
+file *
+```
 
 
