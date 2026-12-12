@@ -147,10 +147,10 @@
 
 ## Command Explanation
 
-- `cat data.txt` – Reads the contents of the file.
-- `tr` – Translates characters.
-- `A-Za-z` – Selects all uppercase and lowercase letters.
-- `N-ZA-Mn-za-m` – Rotates the letters by 13 positions.
+`cat data.txt` – Reads the contents of the file.
+ `tr` – Translates characters.
+ `A-Za-z` – Selects all uppercase and lowercase letters.
+ `N-ZA-Mn-za-m` – Rotates the letters by 13 positions.
    
 # Bandit Level 12 → Level 13
 
