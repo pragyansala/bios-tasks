@@ -208,4 +208,13 @@ file *
 11. After logging in as bandit14, read the password for the next
    level `aaWecNkG4FhxJQxz07uiwzVP6bJiYS65`
 
+# Bandit Level 14 → Level 15
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit14` and the password obtained from Level 13.
+3. Used the nc command to connect to port 30000 on localhost.
+4. Submitted the current level password to the server.
+5. Received the password for Level 15.
+Command used:
+```bash
+nc localhost 30000
 
