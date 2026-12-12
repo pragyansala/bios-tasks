@@ -171,8 +171,8 @@
 
 ```bash
 mktemp -d
-cd /tmp/<temporary-directory>
-cp ~/data.txt .
+cd /tmp/file
+cp data.txt /tmp/file
 xxd -r data.txt > data
 file data
 mv data data.gz
@@ -182,5 +182,30 @@ tar -xf data
 ls -l
 file *
 ```
+# Bandit Level 13 to Level 14
+
+1. Connected to the Bandit server and logged in as `bandit13`.
+2. Used `ls -la` to list the files in the home directory.
+3. Found the private SSH key named `sshkey.private`.
+4. Exited the Bandit 13 SSH session using:
+   ```bash
+      exit
+   ```
+5. From the local computer, copied the private key from the Bandit
+   server using SCP:
+   ```bash
+   scp -P 2220 bandit13@bandit.labs.overthewire.org:~/sshkey.private
+   ```
+7. Changed the private key's permissions so that only the file owner
+   can read and write it:
+   ```bash
+   chmod 600 sshkey.private
+   ```
+9. Used the private key to log in directly as bandit14:
+    ```bash
+   ssh -i sshkey.private -p 2220 bandit14@bandit.labs.overthewire.org
+    ```
+11. After logging in as bandit14, read the password for the next
+   level `aaWecNkG4FhxJQxz07uiwzVP6bJiYS65`
 
 
