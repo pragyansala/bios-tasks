@@ -131,6 +131,27 @@
    ```
 5. I found the password `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro` for the next level.
 6. Used this password to log in as `bandit11` through SSH.
+
+# Bandit Level 11 to Level 12
+
+1. Connected to the Bandit server using SSH.
+2. Logged in with username `bandit11` and the password obtained from Level 10.
+3. Used the `cat data.txt` command to view the file contents.
+4. Identified that the text was encoded using ROT13.
+5. Used the following command to decode the text:
+
+   ```bash
+   cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+   ```
+
+6. Obtained the password `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN` for the next level.
+
+## Command Explanation
+
+- `cat data.txt` – Reads the contents of the file.
+- `tr` – Translates characters.
+- `A-Za-z` – Selects all uppercase and lowercase letters.
+- `N-ZA-Mn-za-m` – Rotates the letters by 13 positions.
    
 
 
