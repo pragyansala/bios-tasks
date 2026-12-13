@@ -211,8 +211,20 @@ file *
 1. Connected to the Bandit server using SSH.
 2. Logged in with username `bandit14` and the password obtained from Level 13.
 3. Used the nc command to connect to port 30000 on localhost.
-4. Submitted the current level password to the server.
-5. Received the password for Level 15.
-```bash
+ ```bash
 nc localhost 30000
+ ```
+5. Submitted the current level password to the server.
+6. Received the password for Level 15 is `pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7`.
+
+# Bandit Level 15 → Level 16
+
+1. Connected to the Bandit server using SSH.
+2. Logged in as `bandit15` using the previous level's password.
+3. Used the following command to establish an encrypted connection:
+  ```bash
+   openssl s_client -connect localhost:30001 -quiet
+  ```
+4. Entered the current level password into the connection.
+5. Received the password for Bandit Level 16 is `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`.
 
