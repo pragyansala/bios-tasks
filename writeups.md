@@ -207,7 +207,7 @@ file *
 11. After logging in as bandit14, read the password for the next
    level `aaWecNkG4FhxJQxz07uiwzVP6bJiYS65`
 
-# Bandit Level 14 → Level 15
+# Bandit Level 14 to  Level 15
 1. Connected to the Bandit server using SSH.
 2. Logged in with username `bandit14` and the password obtained from Level 13.
 3. Used the nc command to connect to port 30000 on localhost.
@@ -217,7 +217,7 @@ nc localhost 30000
 5. Submitted the current level password to the server.
 6. Received the password for Level 15 is `pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7`.
 
-# Bandit Level 15 → Level 16
+# Bandit Level 15 to Level 16
 
 1. Connected to the Bandit server using SSH.
 2. Logged in as `bandit15` using the previous level's password.
@@ -227,4 +227,63 @@ nc localhost 30000
   ```
 4. Entered the current level password into the connection.
 5. Received the password for Bandit Level 16 is `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`.
+
+# Bandit Level 16 to Level 17
+
+1. Scanned ports 31000–32000 using `nmap -sV localhost -p 31000-32000`.
+2. Identified the open ports.
+3. Used `openssl s_client -connect localhost:PORT -quiet` to establish SSL/TLS connections.
+4. Entered the Level 16 password into the correct service.
+5. Retrieved the SSH private key from the server.
+6. Saved the private key in a file `bandit17.key`.
+7. Changed permissions using `chmod 600 /tmp/bandit17.key`.
+8. Connected to Level 17 using SSH with the private key by using the command
+   ```bash
+    ssh -i /tmp/bandit17.key bandit17@bandit.labs.overthewire.org -p 2220`
+   ```
+10. we found the password by using the command:
+     ```bash
+    cat /etc/bandit_pass/bandit17`.
+     ```
+12. Recieved the password for level 17 is `pWXMAZoxGC8JmDMfmT5MGEsobMM3vnj2`
+
+# Bandit Level 17 to Level 18
+
+1. Used `ls` to list the files in the home directory.
+2. Found two files: `passwords.old` and `passwords.new`.
+3. Used `diff ` command to compare both files.
+   ```bash
+   diff passwords.old passwords.new
+   ```
+5. The output showed that line 42 was different.
+6. `<` represented the old line, and `>` represented the new line.
+7. Identified the changed line using the `>` symbol.
+8. The changed line in `passwords.new` contained the Level 18 password.
+10. Recieved the  password for level 18 is `OQxXZjELndr90zuhOTDYBEomI0SZITXI`.
+
+# Bandit Level 18 → Level 19
+
+1. The Level 19 password is stored in a file named `readme`.
+2. The `.bashrc` file is modified to log us out whenever we connect through SSH.
+3. Instead of logging in normally, we execute a command directly through SSH.
+4. Used the following command:
+```bash
+ssh bandit18@bandit.labs.overthewire.org -p 2220 cat readme
+```
+5. Entered the Level 18 password after executing the command.
+6. The `cat readme` command displayed the contents of the file.
+7. The output contained the password `KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI` for Level 19.
+
+# Bandit Level 19 → Level 20
+
+1. Used `ls -l` to list the files and check their permissions.
+2. Found an executable named `bandit20-do` in the home directory.
+3. Executed it using `./bandit20-do` to understand how it works.
+4. The binary has SUID permission, which allows it to run with its owner's permissions.
+5. Used the binary to read the Level 20 password:
+   ```bash
+   ./bandit20-do cat /etc/bandit_pass/bandit20
+   ```
+7. The command displayed the password `4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA` for Level 20.
+
 
