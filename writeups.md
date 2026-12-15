@@ -27,7 +27,7 @@
 1. connected to the bandit server using SSH.
 2. Logged in with username `bandit2` and password  `PK8fYLZg2hnHSz83plBL1iEPKdD3QToB`.
 3. check the file using `ls -l` command.
-4. The password is in the file `--spaces in this filename--`.
+4. The password is in the file `./--spaces in this filename--`.
 5. used the cat command `cat --"spaces in this filename`.
 6. I found the password `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
 7. used this password to log into `bandit3` using SSH.
