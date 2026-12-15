@@ -287,3 +287,26 @@ ssh bandit18@bandit.labs.overthewire.org -p 2220 cat readme
 7. The command displayed the password `4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA` for Level 20.
 
 
+# Bandit Level 20 → Level 21
+
+1. Login to Bandit Level 20.
+2. List the files using `ls` command.
+3. Open another terminal and start a Netcat listener:
+   ```bash
+   nc -l -p 1234
+   ```
+   4. In the first terminal, execute:
+  ```bash
+   ./suconnect 1234
+   ```
+5. In the Netcat terminal, enter the Level 20 password and press Enter.
+6. The program verifies the password and returns the Level 21 password.
+
+## Commands Used
+
+- `ls` – Lists files.
+- `nc -l -p 1234` – Starts a listener on port 1234.
+- `./suconnect 1234` – Connects to the specified port.
+
+
+
