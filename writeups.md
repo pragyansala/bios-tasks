@@ -126,7 +126,7 @@
 3. Used the `ls-l` to check the file `data.txt`.
 4. To decode the base64 encoded data present file we have to use base64 command.
    ```bash
-    base64 data.txt
+    base64 -d data.txt
    ```
 5. I found the password `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro` for the next level.
 6. Used this password to log in as `bandit11` through SSH.
